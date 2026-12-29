@@ -4,8 +4,8 @@
 
 | skill | 最新版本 |
 |---|---|
-| 美術設計 `breaking-doodles-art` | **2026.12.29.1** |
-| 作品串接 `breaking-doodles-connect` | **2026.12.29.1** |
+| 美術設計 `breaking-doodles-art` | **2026.12.29.2** |
+| 作品串接 `breaking-doodles-connect` | **2026.12.29.2** |
 
 ## 怎麼知道自己的是不是最新
 
