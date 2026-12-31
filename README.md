@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <img alt="美術設計 2026.12.31.1" src="https://img.shields.io/badge/art-2026.12.31.1-40c2c2?style=flat-square" />
-  <img alt="作品串接 2026.12.31.1" src="https://img.shields.io/badge/connect-2026.12.31.1-e35097?style=flat-square" />
+  <img alt="美術設計 2026.12.31.2" src="https://img.shields.io/badge/art-2026.12.31.2-40c2c2?style=flat-square" />
+  <img alt="作品串接 2026.12.31.2" src="https://img.shields.io/badge/connect-2026.12.31.2-e35097?style=flat-square" />
 </p>
 
 <p align="center">
@@ -25,8 +25,8 @@
 
 | | skill | 做什麼 | 最新版本 |
 |---|---|---|---|
-| 🎨 | **美術設計**<br />`breaking-doodles-art` | 顏色、字體、Logo、吉祥物、頁面範本 | **2026.12.31.1** |
-| 🔌 | **作品串接**<br />`breaking-doodles-connect` | 回傳人次、場次、投稿數、瀏覽量 | **2026.12.31.1** |
+| 🎨 | **美術設計**<br />`breaking-doodles-art` | 顏色、字體、Logo、吉祥物、頁面範本 | **2026.12.31.2** |
+| 🔌 | **作品串接**<br />`breaking-doodles-connect` | 回傳人次、場次、投稿數、瀏覽量 | **2026.12.31.2** |
 
 版本是「日期.當天第幾版」。你的版本和上表相同或比較新，就不用更新。
 
